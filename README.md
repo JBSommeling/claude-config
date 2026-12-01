@@ -90,7 +90,7 @@ On Claude, every agent uses the bare model alias (`haiku`, `sonnet`, `opus`), so
 ### Repository layout
 
 ```
-.agents/           shared content: 7 agent bodies, 29 workflows, 21 skills, hooks, conventions.md
+.agents/           shared content: 7 agent bodies, 29 workflows, 24 skills, hooks, conventions.md
 .claude/           Claude wiring: CLAUDE.md, settings.json, *.header.md
 .codex/            Codex wiring: AGENTS.md, config.toml, *.header.toml
 docs/adr/          11 architecture decision records
@@ -210,6 +210,11 @@ Methodology playbooks the orchestrator reads before acting and delegates within.
 | `animate-expo` | emilkowalski/skills | React Native and Expo animation decisions |
 | `animate` | emilkowalski/skills | Build web animations, choosing the right curve, duration, and properties |
 | `clarity` | addyosmani/clarity | Draft, rewrite, review, or lint reader-facing prose so it reads specific rather than generic |
+| `to-tickets` | mattpocock/skills | Split a spec or plan into vertical-slice tickets with blocking links on GitHub Issues, Azure Boards or local files |
+| `wayfinder` | mattpocock/skills | Chart work too big for one spec as a map of decision tickets and settle them one per session |
+| `to-questionnaire` | mattpocock/skills | Turn a question only someone else can answer into a Markdown questionnaire for them |
+
+These three are user-invoked only: `/to-tickets`, `/wayfinder` and `/to-questionnaire` in Claude Code, `$to-tickets`, `$wayfinder`, `$to-questionnaire` in Codex.
 
 ## License
 
